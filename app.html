@@ -1,0 +1,23 @@
+  <div class="top"><span class="lg">ALI FX</span><span class="pill" id="mkpill"></span><span class="sp"></span><button class="bt" id="btnSes">🕒 Sessions</button><button class="bt" id="btnNews">📰 News<b id="nb">0</b></button></div>
+  <div class="ses" id="sesRow"></div>
+  <div class="card nx" id="nx"></div>
+  <div class="tk" id="tkApp"></div>
+  <div class="card">
+    <div class="seg"><button class="bt on" id="m_scalp">⚡ Scalping</button><button class="bt" id="m_intra">📈 Intraday</button></div>
+    <div class="g">
+      <div><label>Market</label><select id="pair"></select></div>
+      <div><label>Timeframe</label><select id="tf"></select></div>
+      <div><label>Target</label><select id="tgt"><option value="acc">Higher accuracy</option><option value="bal" selected>Balanced</option><option value="rew">Higher reward</option></select></div>
+      <div><label>Quality</label><select id="q"><option value="norm">Normal</option><option value="strict" selected>Strict</option><option value="elite">Elite (rare, best)</option></select></div>
+    </div>
+    <label style="margin-top:12px">Strategies</label>
+    <div class="ch" id="chips"></div>
+    <label class="ch" style="display:flex;margin-top:10px;text-transform:none;letter-spacing:0"><input id="prof" type="checkbox" checked> Only setups with a profitable record</label>
+    <div style="margin-top:10px"><label>Twelve Data API key</label><input id="key" type="password" placeholder="API key"></div>
+    <button class="go" id="go">Scan markets</button>
+    <div id="msg" class="note"></div>
+  </div>
+  <div id="out"></div>
+  <p class="disc">Ali FX is a signal and analysis tool only, not a financial adviser. Nothing here is investment advice. You decide how much to risk. Past results do not guarantee future performance and trading can lose money.</p>
+  <div class="ov" id="ov"></div>
+  <aside class="dr" id="dr"><div class="tabs"><button class="bt on" id="tabN">News</button><button class="bt" id="tabS">Sessions &amp; Volatility</button><button class="bt x" id="drX">✕</button></div><div id="drBody"></div></aside>
